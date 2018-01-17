@@ -1,6 +1,6 @@
 # Project 1: Titanic EDA
 
-This week was all about Pandas and plotting. At this point you should be chomping at the bit to do some Data Science. If so, good!
+This week was all about Pandas and plotting. At this point you should be chomping at the bit to get your hands dirty on a real-world dataset.
 
 For this project, we're going to take a look at the Titanic manifest. We'll be exploring this data to see what we can learn regarding the survival rates of different groups of people.
 
