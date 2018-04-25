@@ -1,11 +1,11 @@
-# Project 1: Titanic EDA
+# Lab: Titanic EDA
 
 This week was all about Pandas and plotting. At this point you should be chomping at the bit to get your hands dirty on a real-world dataset.
 
-For this project, we're going to take a look at the Titanic manifest. We'll be exploring this data to see what we can learn regarding the survival rates of different groups of people.
+For this lab, we're going to take a look at the Titanic manifest. We'll be exploring this data to see what we can learn regarding the survival rates of different groups of people.
 
 ## Prework
-Fork and clone this repo. At the end of this project, you'll submit a pull request using the `Titanic.ipynb` notebook to answer the questions below.
+Fork and clone this repo. At the end of this lab, you'll submit a pull request using the `Titanic.ipynb` notebook to answer the questions below.
 
 ## Step 1: Reading the data
 
@@ -45,21 +45,3 @@ Note: `NaN`, empty, and missing are synonymous.
 
 ## Step 5: Plotting
 Using Matplotlib and Seaborn, create several charts showing the survival rates of different groups of people. It's fine if a handful of charts are basic (Gender, Age, etc), but what we're really looking for is something beneath the surface.
-
-## Project Feedback + Evaluation
-
-Projects will be evaluated across several categories.  For each category, students will receive a score on a scale of 0-3.
-
-Score | Expectations
------ | ------------
-**0** | _Does not meet expectations. Try again._
-**1** | _Approaching expectations. Getting there..._
-**2** | _Meets expectations. Great job._
-**3** | _Surpasses expectations. Brilliant!_
-
-For project 1 the evaluation categories are as follows:
-
-- **Organization**:	Clearly commented, annotated and sectioned Jupyter notebook.  Comments and annotations add clarity, explanation and intent to the work.  Notebook is well-structured with title, author and sections. Assumptions are stated and justified.
-- **Data Structures**:	Python data structures including lists, dictionaries and imported structures (e.g. DataFrames), are created and used correctly.  The appropriate data structures are used in context.  Data structures are created and accessed using appropriate mechanisms such as comprehensions, slices, filters and copies.
-- **Python Syntax and Control Flow**:	Python code is written correctly and follows standard style guidelines and best practices.  There are no runtime errors.  The code is expressive while being reasonably concise.
-- **Charting**: 	Charts (from Pandas, Matplotlib, and Seaborn) are created and used correctly. The appropriate charts are used in context. Charts are created and accessed using appropriate mechanisms.
