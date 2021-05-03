@@ -11,8 +11,8 @@ Fork and clone this repo.
 
 1. Go to [https://www.kaggle.com/c/titanic/data](https://www.kaggle.com/c/titanic/data)
 2. If you scroll down the page a bit, you'll see a data dictionary explaining each of the columns. Take a minute to familiarize yourself with how the csv is structured.
-4. Download the `train.csv` file into this lab folder.
-3. Create an iPython notebook and load the csv into pandas.
+3. Download the `train.csv` file into this lab folder.
+4. Open the starter-code notebook
 
 ## Step 2: Cleaning the data
 1. Create a bar chart showing how many missing values are in each column
@@ -34,7 +34,7 @@ Note: `NaN`, empty, and missing are synonymous.
   - Do the same thing for `Sex`
   - BONUS: Extract the title from everyone's name and create dummy columns
 
-## Step 4: Exploratory analysis 
+## Step 4: Exploratory analysis
 _[`df.groupby()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.groupby.html) may be very useful._
 
 1. What was the survival rate overall?
