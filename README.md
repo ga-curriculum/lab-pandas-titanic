@@ -9,12 +9,15 @@ Fork and clone this repo.
 
 ## Step 1: Reading the data
 
-1. Go to [https://www.kaggle.com/c/titanic/data](https://www.kaggle.com/c/titanic/data)
-2. If you scroll down the page a bit, you'll see a data dictionary explaining each of the columns. Take a minute to familiarize yourself with how the csv is structured.
-4. Download the `train.csv` file into this lab folder.
-3. Create an iPython notebook and load the csv into pandas.
+In the [notebook](./Titanic.ipynb) provided, do the following:
+
+1. Import `pandas` and `matplotlib.pyplot`
+1. Load [train.csv](./train.csv) as a `pandas` DataFrame.
+1. In each of the following sections, copy the question as a python comment, then answer the question with your own code.
+1. Refer to the [Titanic Kaggle competition](https://www.kaggle.com/c/titanic/data) if you need an explanation for any of the columns.
 
 ## Step 2: Cleaning the data
+
 1. Create a bar chart showing how many missing values are in each column
   - *Bonus* : Theres a good library for visualizing missing values called Missingno.
       - [Install Instructions](https://pypi.org/project/missingno/)
